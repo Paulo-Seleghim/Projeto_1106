@@ -1,0 +1,20 @@
+# Dependências do Projeto (Geradas no npm install)
+node_modules/
+
+# Variáveis de ambiente sensíveis com chaves e senhas reais
+.env
+
+# Logs do sistema e de erros
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos temporários do Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Pastas de build ou cobertura de testes (se houver)
+dist/
+coverage/
+.history/
